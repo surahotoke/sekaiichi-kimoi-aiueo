@@ -26,7 +26,16 @@ hr::before {
 ::column::scroll-marker {
   counter-increment: a;
   content: counter(a, hiragana);
+  background: white;
   aspect-ratio: 1;
   border: solid 0.4dvmin;
+  border-radius: 10%;
   font-size: 3dvmin;
+  filter: brightness(0.85);
+  box-shadow: 0 0.5dvmin 1dvmin rgba(0,0,0,0.3);
+  transition: all 150ms;
+}
+::column::scroll-marker:hover {
+  filter: brightness(1);
+  scale: 1.06;
 }
